@@ -1,0 +1,23 @@
+[workspace]
+members = [
+    "pwman-domain",
+    "pwman-crypto",
+    "pwman-storage",
+    "pwman-core",
+    "pwman-cli",
+    "sync/pwman-sync-core",
+    "sync/pwman-sync-filelog",
+    "sync/pwman-sync-proto",
+    "sync/pwman-sync-server",
+]
+resolver = "2"
+
+#[workspace.metadata]
+# Platz für gemeinsame Konfigs
+#
+#[workspace.dependencies]
+#serde = { version = "1.0", features = ["derive"] }
+#uuid = { version = "1.8", features = ["serde", "v4"] }
+#time = { version = "0.3", features = ["serde", "formatting"] }
+#thiserror = "1.0"
+#serde_json = "1.0"

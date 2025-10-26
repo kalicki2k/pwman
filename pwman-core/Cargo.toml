@@ -1,0 +1,15 @@
+[package]
+name = "pwman-core"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+anyhow = "1"
+serde_json = "1.0.145"
+uuid = { version = "1.18.1", features = ["v4"] }
+zeroize = "1"
+serde = { version = "1.0.228", features = ["derive"] }
+
+pwman-crypto = { path = "../pwman-crypto" }
+pwman-domain = { path = "../pwman-domain" }
+

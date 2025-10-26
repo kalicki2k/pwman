@@ -1,0 +1,16 @@
+[package]
+name = "pwman-sync-filelog"
+version = "0.1.0"
+edition = "2024"
+license = "MIT"
+description = "Filesystem-backed EventLog for pwman-sync (one-event-per-file, atomic)."
+
+[dependencies]
+serde_json = "1.0"
+uuid = { version = "1.8", features = ["serde", "v4"] }
+libc = "0.2.177"
+
+pwman-sync-core = { path = "../pwman-sync-core" }
+
+[dev-dependencies]
+tempfile = "3.10"
